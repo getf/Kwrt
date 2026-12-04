@@ -1,3 +1,12 @@
+# 定制项目
+
+以下目录是此前单独存放、未进入 `main` 的构建资料，现已放回仓库根目录。factory 与 sysupgrade 固件二进制不进入 Git。
+
+- CMCC XR30 256MB NAND：[`xr30-256m-vantage/`](xr30-256m-vantage/README.md)
+- CMCC RAX3000M NAND 256MB：[`rax3000m-nand-256/`](rax3000m-nand-256/README.md)
+
+---
+
 #### 固件下载与在线定制: [openwrt.ai](https://openwrt.ai)
 
 ### openwrt 软路由固件
