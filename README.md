@@ -4,6 +4,11 @@
 
 - CMCC XR30 256MB NAND：[`xr30-256m-vantage/`](xr30-256m-vantage/README.md)
 - CMCC RAX3000M NAND 256MB：[`rax3000m-nand-256/`](rax3000m-nand-256/README.md)
+- 一键编译脚本：[`onekey/`](onekey/)（2023-01-20 的 `build.sh`、`rebuild.sh`）
+
+历史机型目录按各自最后一次仍在仓库里的内容放回 `devices/`。旧的顶层名字对应关系：`k2p` → `devices/phicomm-k2p`，`N1` → `devices/phicomm-N1`。
+
+`amlogic_mesongx`、`armvirt_64`、`armvirt_pcat`、`at91_sama5`、`bcm27xx_bcm2708`、`bcm4908_generic`、`doornet1`、`doornet2`、`hiwifi-hc5962`、`ipq50xx_arm`、`ipq60xx_generic`、`ipq807x`、`ipq807x_generic`、`ipq807x_ipq60xx`、`k2p-32m-usb`、`kirkwood_generic`、`mediatek_gl_mt7981`、`mediatek_mt7981`、`mediatek_mt7986`、`meson_meson8b`、`nanopi-r2c`、`nanopi-r2s`、`nanopi-r4s`、`newifi-d2`、`phicomm-N1`、`phicomm-k2p`、`ramips_mt7620`、`ramips_mt76x8`、`redmi-ac2100`、`redmi-ax6s`、`rockchip`、`rockchip_rk3588_armv8`、`rockchip_rk3588_bsp`、`rockchip_rk35xx`、`Rpi-4B`、`x86_generic`、`xiaomi-r3p`、`XY-C5`
 
 ---
 
